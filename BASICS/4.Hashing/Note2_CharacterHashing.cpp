@@ -27,9 +27,6 @@ int main(){
 
 
 
-
-
-
     // IF USING ONLY SMALLCAPS
     
     int hashh[26] = {0};
